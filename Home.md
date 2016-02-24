@@ -1,1 +1,1 @@
-Welcome to the just-animate wiki!
+Welcome to the Just Animate wiki!
